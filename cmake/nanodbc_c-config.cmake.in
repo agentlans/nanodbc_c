@@ -1,0 +1,8 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(nanodbc CONFIG)
+find_dependency(ODBC)
+
+include("${CMAKE_CURRENT_LIST_DIR}/nanodbc_c_targets.cmake")
+check_required_components(nanodbc_c)
